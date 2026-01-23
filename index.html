@@ -715,22 +715,22 @@
             </div>
 
             <div class="bg-white dark:bg-darkCard p-6 rounded-3xl border border-slate-100 dark:border-slate-800">
-                <h3 class="text-xl font-black mb-4">Statistik Ringkasan</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="text-center p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl">
-                        <p class="text-sm text-slate-500 mb-2">Rata-rata Order</p>
-                        <p class="text-3xl font-black text-blue-600">Rp ${(orders.reduce((s, o) => s + o.total, 0) / orders.length / 1000000).toFixed(1)}jt</p>
-                    </div>
-                    <div class="text-center p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl">
-                        <p class="text-sm text-slate-500 mb-2">Total Produk Terjual</p>
-                        <p class="text-3xl font-black text-purple-600">${products.reduce((s, p) => s + p.sold, 0)}</p>
-                    </div>
-                    <div class="text-center p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl">
-                        <p class="text-sm text-slate-500 mb-2">Nilai Stok</p>
-                        <p class="text-3xl font-black text-green-600">Rp ${(products.reduce((s, p) => s + (p.price * p.stock), 0) / 1000000).toFixed(1)}jt</p>
-                    </div>
-                </div>
-            </div>
+    <h3 class="text-xl font-black mb-4">Statistik Ringkasan</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="text-center p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl">
+            <p class="text-sm text-slate-500 mb-2">Rata-rata Order</p>
+            <p class="text-3xl font-black text-blue-600">Rp ${(orders.reduce((s, o) => s + o.total, 0) / orders.length / 1000000).toFixed(1)}jt</p>
+        </div>
+        <div class="text-center p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl">
+            <p class="text-sm text-slate-500 mb-2">Total Produk Terjual</p>
+            <p class="text-3xl font-black text-purple-600">${products.reduce((s, p) => s + p.sold, 0)}</p>
+        </div>
+        <div class="text-center p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl">
+            <p class="text-sm text-slate-500 mb-2">Nilai Stok</p>
+            <p class="text-2xl md:text-3xl font-black text-green-600">Rp ${(products.reduce((s, p) => s + (p.price * p.stock), 0) / 1000000).toFixed(1)}jt</p>
+        </div>
+    </div>
+</div>
         `;
 
         document.getElementById('page-profile').innerHTML = `
